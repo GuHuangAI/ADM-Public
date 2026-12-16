@@ -19,7 +19,7 @@ Based on ADM, the downstream works are listed as follows:
 ![Framework](assets/framework.png)
 
 # News
-- This paper is accepted by TIP (CCF-A), 2026-12-06.
+- This paper is accepted by TIP (CCF-A), 2026-12-15.
 - Update [ddm_const_2](ddm/ddm_const_2.py), replacing the noise scheduler \sqrt(t) with t. 
 - We now update training for text-2-img, please refer to [text-2-img](#viii-training-for-text-2-iamge).
 - We now modify the two-branch UNet, resulting a single-decoder UNet architecture.  
