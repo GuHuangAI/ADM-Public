@@ -11,7 +11,7 @@ Based on ADM, the downstream works are listed as follows:
 | [**DiffMOT**](https://github.com/Kroery/DiffMOT)                         | Multiple object tracking   | 2024-02-27 | **CVPR 2024**                                          |
 | [**DiffusionEdge**](https://github.com/GuHuangAI/DiffusionEdge)          | Edge detection             | 2023-12-09 | **AAAI 2024**                                          |
 
-# ADM
+# ADM (TIP2026)
 ## Simultaneous Image to Zero and Zero to Noise: Diffusion Models with Analytical Image Attenuation ([![arxiv paper](https://img.shields.io/badge/arXiv-Paper-red)](https://arxiv.org/abs/2306.13720))
 ![Teaser](assets/figure1.png)
 
@@ -19,6 +19,7 @@ Based on ADM, the downstream works are listed as follows:
 ![Framework](assets/framework.png)
 
 # News
+- This paper is accepted by TIP (CCF-A), 2026-12-06.
 - Update [ddm_const_2](ddm/ddm_const_2.py), replacing the noise scheduler \sqrt(t) with t. 
 - We now update training for text-2-img, please refer to [text-2-img](#viii-training-for-text-2-iamge).
 - We now modify the two-branch UNet, resulting a single-decoder UNet architecture.  
